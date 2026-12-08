@@ -39,8 +39,8 @@ The charts use the included CSV. To try the optional SQL queries, load the data 
 <a class="anchor" id="references"></a>
 >## References
 
-[U.S. Census Bureau - Monthly Retail Trade Survey](https://www.census.gov/retail/mrts/about_the_surveys.html) - census
+[U.S. Census Bureau - Monthly Retail Trade Survey](https://www.census.gov/retail/mrts/about_the_surveys.html) 
 
-[Pandas documentation - DataFrame.pct_change](https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.pct_change.html) - Pandas Documentation
+[Pandas documentation - DataFrame.pct_change](https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.pct_change.html) 
 
-[Pandas documenatation - Windowing operations](https://pandas.pydata.org/docs/user_guide/window.html) - Pandas Documentation# ETL_Analysis_and_Visualization
+[Pandas documenatation - Windowing operations](https://pandas.pydata.org/docs/user_guide/window.html) 
