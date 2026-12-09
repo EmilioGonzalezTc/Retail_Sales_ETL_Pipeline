@@ -1,4 +1,4 @@
-# ETL_Analysis_and_Visualization
+# Retail_Sales_ETL_Pipeline
 
 ![Monthly Retail Trade](mrts.jpg)
 
